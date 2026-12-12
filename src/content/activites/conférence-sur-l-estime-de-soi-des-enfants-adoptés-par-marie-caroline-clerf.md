@@ -2,7 +2,7 @@
 titre: 'Le 11 mai: Conférence sur "L''estime de soi : un super pouvoir pour bien grandir." par Marie Charlotte CLERF'
 ordre: 6
 resume: ''
-image: ''
+image: /medias/uploads/1583345325319.webp
 dates: []
 ---
 
