@@ -4,7 +4,7 @@ ordre: 4
 resume: |-
   A l'issu de l'assemblée générale, Anthony FENEUIL nous présentera son livre.
   "Rien de Caché".
-image: /medias/uploads/image_2026-11-30_154417647.webp
+image: /medias/uploads/Ref 19-06 p19 Recherche Feneuil copie.jpg (1).webp
 dates: []
 ---
 
