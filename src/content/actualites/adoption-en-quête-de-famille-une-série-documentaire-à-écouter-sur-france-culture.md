@@ -2,7 +2,8 @@
 titre: 'Adoption, en quête de famille : une série documentaire à écouter sur France Culture'
 date: 2026-12-10
 dateIncertaine: false
-categories: []
+categories:
+  - News/Blog
 resume: |-
   Quatre épisodes pour explorer les multiples facettes de l'adoption, donner la parole aux personnes concernées et interroger notre regard sur la filiation, les origines et la construction de l'identité.
   L'adoption est une histoire de rencontres, mais aussi de séparations, de parcours singuliers, de questions et parfois de silences.
