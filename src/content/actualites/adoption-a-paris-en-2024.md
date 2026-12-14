@@ -1,7 +1,7 @@
 ---
 titre: L'adoption à Paris en 2025
 date: 2026-11-30
-dateIncertaine: true
+dateIncertaine: false
 categories:
   - Adoption en France
 resume: ''
