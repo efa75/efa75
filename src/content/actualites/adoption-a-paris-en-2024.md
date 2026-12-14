@@ -8,7 +8,7 @@ resume: ''
 image: ''
 ---
 
-Le BDE, (Bureau de Droits et des projets de ie des enfants) nous a transmis les chiffres de l'adoption à Paris en 2025:
+Le BDE, (Bureau de Droits et des projets de vie des Enfants) nous a transmis les chiffres de l'adoption à Paris en 2025:
 
 16 pupilles dont 13 bébés et 3 enfants "grands" ( 4 ans 1/2, 6 ans, 6 ans 1/2) . L'un d'entre eux a été adopté par sa famille d'accueil.
 
